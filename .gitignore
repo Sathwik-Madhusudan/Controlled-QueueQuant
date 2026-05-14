@@ -16,3 +16,5 @@ data/
 # Large model weights or cached exports
 model/yolov8m.pt
 model/yolov8m.onnx
+.DS_Store
+.vscode/
