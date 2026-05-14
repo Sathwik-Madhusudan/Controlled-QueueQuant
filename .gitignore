@@ -1,0 +1,18 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset files
+data/
+*.zip
+*.tar.gz
+
+# Large model weights or cached exports
+model/yolov8m.pt
+model/yolov8m.onnx
